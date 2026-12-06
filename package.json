@@ -1,0 +1,31 @@
+{
+  "name": "jaebul-politics-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "『이번 생은 상한가 × 대한민국 제패』 — iOS/Android 스토어 제출용 Capacitor 래퍼",
+  "license": "UNLICENSED",
+  "scripts": {
+    "sync:web": "curl -fsSL https://wodyd664.github.io/game/index.html -o www/index.html",
+    "cap:add:ios": "npx cap add ios",
+    "cap:add:android": "npx cap add android",
+    "sync": "npx cap sync",
+    "open:ios": "npx cap open ios",
+    "open:android": "npx cap open android",
+    "assets": "npx capacitor-assets generate --iconBackgroundColor '#0a0d16' --splashBackgroundColor '#05070c'",
+    "build:android": "cd android && ./gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/ios": "^6.2.0",
+    "@capacitor/splash-screen": "^6.0.4",
+    "@capacitor/status-bar": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
