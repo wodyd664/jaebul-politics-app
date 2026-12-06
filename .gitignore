@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+
+# Capacitor native projects are generated locally (see README)
+ios/
+android/
+
+# build output / signing keys
+build/
+dist/
+*.keystore
+*.jks
